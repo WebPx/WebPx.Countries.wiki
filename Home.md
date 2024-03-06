@@ -1,4 +1,3 @@
-# Welcome to the WebPx Countries Catalog wiki!
 This is a library that provides information about all the regiones according to [UN M49 Standard](https://en.wikipedia.org/wiki/UN_M49) and [ISO 3166-1](https://es.wikipedia.org/wiki/ISO_3166) for Numeric, Alpha-2 and Alpha-3 Codes for all the countries in the world.
 ## Features
 ### Regions
